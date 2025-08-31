@@ -13,6 +13,7 @@ Neste projeto, você terá a oportunidade de criar um Sistema Bancário em Pytho
 ![Vídeo de prévia](./.github/desafio01.gif)
 
 ## Desafio 02: Otimizando o Sistema Bancário com Funções Python
+
 Descrição:
 
 Neste desafio, você terá a oportunidade de otimizar o Sistema Bancário previamente desenvolvido com o uso de funções Python. O objetivo é aprimorar a estrutura e a eficiência do sistema, implementando as operações de depósito, saque e extrato em funções específicas. Você terá a chance de refatorar o código existente, dividindo-o em funções reutilizáveis, facilitando a manutenção e o entendimento do sistema como um todo. Prepare-se para aplicar conceitos avançados de programação e demonstrar sua habilidade em criar soluções mais elegantes e eficientes utilizando Python.
@@ -30,3 +31,17 @@ Nesse desafio foram feitas 3 alterações que foram pedidas, além de duas novas
 ## Prévia do desafio 02
 
 ![Vídeo de prévia](./.github/desafio02.gif)
+
+## Desafio 03: Modelando o Sistema Bancário em POO com Python
+
+Descrição:
+
+Neste desafio iremos atualizar a implementação do sistema bancário, para armazenar os dados de clientes e contas bancárias em objetos ao invés de dicionários. O código deve seguir o modelo de classes UML.
+
+<img src=".github/uml.png">
+
+Eu não consegui fazer tudo, só consegui implementar as opções de deposito, saque e saldo da conta.
+
+## Prévia do desafio 03
+
+![Vídeo de prévia](./.github/desafio03.gif)
